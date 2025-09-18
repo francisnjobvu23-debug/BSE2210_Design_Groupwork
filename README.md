@@ -4,7 +4,9 @@ Group work assignment
 ##Members details.
 
 Katendi Kamanga, 2410432, BSE, Year Two(2), Semester Two(2), Female.
+
 Taizya Nakapende, 2410396, BSE, Year Two(2), Semester Two(2), Female.
+
 Francis Njobvu, 2410362, BSE, Year Two(2), Semester Two(2), Male.
 
 ##Contributions.
