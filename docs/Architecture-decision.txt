@@ -1,0 +1,34 @@
+
+Choice of Architecture (Microservices)
+
+1# Context
+The Unified Student Experience Platform (USEP) must support academic, financial, and community services. 
+It will serve a diverse, international student body, integrate with existing system, and must be scalable, ethical, and sustainable beyond 2025. 
+Budget constraints mean outsourcing should be considered for non-core components.
+
+2# Decision
+Adopt a (microservices architecture) with modular, independently deployable services grouped into:
+- Academic services (course registration, timetable, exam results)
+- Support services (AI advising, financial aid tracking, loan alerts)
+- Community services (events calendar, clubs, forums)
+- Integration & gateway services (LMS/HR adapters, SSO)
+
+3# Rationale
+- Scalability: services can scale independently based on load (e.g., course registration spikes).
+- Flexibility: teams can develop, deploy, and iterate on services independently.
+- Resilience: service failure is isolated and does not necessarily take down the whole platform.
+- Maintainability: modular codebases reduce cognitive load and allow focused ownership.
+
+4# Consequences
+- Positive:
+  - Easier to extend with new services (future proofing past 2025).
+  - Better alignment with cloud-native and serverless strategies.
+- Negative:
+  - Increased operational complexity (DevOps, monitoring, distributed tracing required).
+  - Potentially higher short-term cost from multiple deployments and services.
+  - Need for robust inter-service communication and API versioning strategy.
+
+5# Mitigations
+- Invest in observability (logging, tracing, metrics) and standardized deployment pipelines.
+- Use managed cloud services where possible to reduce maintenance overhead.
+- Create clear interface contracts and use API gateways to decouple services.
